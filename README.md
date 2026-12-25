@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Nijampudi%20Ram%20Charan&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Nijampudi Ram Charan" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:DB2777&height=200&section=header&text=Nijampudi%20Ram%20Charan&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Nijampudi Ram Charan" />
 </p>
 
 <p align="center">
@@ -23,20 +23,39 @@ I'm a third-year Computer Science student at **NIT Durgapur**. I build full-stac
 
 ## 🚀 Featured Projects
 
-### [AyuSakshi – IP-SAKTHI Sahayak](https://github.com/Team-Zenith-SIH-2026/AyuSakshi-IP-SAKTHI-Sahayak)
-A multilingual AI knowledge assistant for intellectual property and regulatory guidance in the AYUSH domain. Selected in Smart India Hackathon 2026.
-
-`Python` `RAG` `PostgreSQL` `pgvector` `Redis` `Neo4j`
-
-### [Employee Onboarding Platform](https://github.com/ramcharan210/employee-onboarding-platform)
-A web platform that streamlines the employee onboarding process.
-
-`React` `Node.js` `Express.js` `PostgreSQL` `Tailwind CSS` `Docker`
-
-### [Room Finder](https://github.com/ramcharan210/RoomSearch)
-A MERN application that helps students discover and search for available rooms.
-
-`React` `Node.js` `Express.js` `MongoDB` `Tailwind CSS`
+<table>
+<tr>
+<td colspan="2" valign="top">
+<h3 align="center">🌿 AyuSakshi – IP-SAKTHI Sahayak</h3>
+<p align="center"><b>⭐ Smart India Hackathon 2026 Selected</b><br/>Multilingual AI assistant for IP and regulatory guidance in the AYUSH domain.</p>
+<ul><li>Knowledge assistance using retrieval-augmented generation</li><li>Built with Team Zenith</li></ul>
+<p align="center">
+<img src="./tech-ayusakshi.svg" alt="Python, RAG, PostgreSQL, pgvector, Redis, Neo4j" />
+</p>
+<p align="center"><a href="https://github.com/Team-Zenith-SIH-2026/AyuSakshi-IP-SAKTHI-Sahayak"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">⚡ Employee Onboarding</h3>
+<p align="center">Onboarding lifecycle automation for HR, IT, security and new hires.</p>
+<ul><li>Access control for 6 roles</li><li>Dependency-based task workflows</li><li>SLA tracking and audit logs</li></ul>
+<p align="center">
+<img src="./tech-onboarding.svg" alt="React, Node.js, Express, PostgreSQL, Tailwind, Jest" />
+</p>
+<p align="center"><a href="https://github.com/ramcharan210/employee-onboarding-platform"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🏠 Room Search</h3>
+<p align="center">Hostel room search, allocation and room-sharing requests.</p>
+<ul><li>Admin and student portals</li><li>Roommate approval for join requests</li><li>Capacity and eligibility checks</li></ul>
+<p align="center">
+<img src="./tech-roomsearch.svg" alt="React, Node.js, Express, MongoDB, Tailwind" />
+</p>
+<p align="center"><a href="https://github.com/ramcharan210/RoomSearch"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
+</td>
+</tr>
+</table>
 
 ## 🏆 Achievements
 
@@ -53,7 +72,7 @@ A MERN application that helps students discover and search for available rooms.
 | **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="HTML, CSS, React, Tailwind CSS" /> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" alt="MongoDB, PostgreSQL, Redis" /> |
-| **ML & Data** | NumPy · Pandas · Matplotlib · Scikit-learn · RAG |
+| **ML & Data** | <img src="./ml-tools.svg" alt="NumPy, Pandas, Matplotlib, Scikit-learn, RAG" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux" alt="Git, GitHub, VS Code, Docker, Linux" /> |
 
 ## 📊 GitHub Stats
