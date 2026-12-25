@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:DB2777&height=200&section=header&text=Nijampudi%20Ram%20Charan&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Nijampudi Ram Charan" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:DB2777&height=200&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Nijampudi%20Ram%20Charan&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Nijampudi Ram Charan" />
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ I'm a third-year Computer Science student at **NIT Durgapur**. I build full-stac
 <table>
 <tr>
 <td colspan="2" valign="top">
-<h3 align="center">🌿 AyuSakshi – IP-SAKTHI Sahayak</h3>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:064E3B,50:047857,100:10B981&height=80&width=1000&section=header&text=%F0%9F%8C%BF%20AyuSakshi%20%E2%80%93%20IP-SAKTHI%20Sahayak&fontSize=28&fontColor=ffffff&fontAlignY=55" width="100%" alt="🌿 AyuSakshi – IP-SAKTHI Sahayak" /></p>
 <p align="center"><b>⭐ Smart India Hackathon 2026 Selected</b><br/>Multilingual AI assistant for IP and regulatory guidance in the AYUSH domain.</p>
 <ul><li>Knowledge assistance using retrieval-augmented generation</li><li>Built with Team Zenith</li></ul>
 <p align="center">
@@ -37,7 +37,7 @@ I'm a third-year Computer Science student at **NIT Durgapur**. I build full-stac
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3 align="center">⚡ Employee Onboarding</h3>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D9488,100:2563EB&height=110&width=600&section=header&text=%E2%9A%A1%20Employee%20Onboarding&fontSize=44&fontColor=ffffff&fontAlignY=55" width="100%" alt="⚡ Employee Onboarding" /></p>
 <p align="center">Onboarding lifecycle automation for HR, IT, security and new hires.</p>
 <ul><li>Access control for 6 roles</li><li>Dependency-based task workflows</li><li>SLA tracking and audit logs</li></ul>
 <p align="center">
@@ -46,7 +46,7 @@ I'm a third-year Computer Science student at **NIT Durgapur**. I build full-stac
 <p align="center"><a href="https://github.com/ramcharan210/employee-onboarding-platform"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
 </td>
 <td width="50%" valign="top">
-<h3 align="center">🏠 Room Search</h3>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:F97316,100:DC2626&height=110&width=600&section=header&text=%F0%9F%8F%A0%20Room%20Search&fontSize=44&fontColor=ffffff&fontAlignY=55" width="100%" alt="🏠 Room Search" /></p>
 <p align="center">Hostel room search, allocation and room-sharing requests.</p>
 <ul><li>Admin and student portals</li><li>Roommate approval for join requests</li><li>Capacity and eligibility checks</li></ul>
 <p align="center">
