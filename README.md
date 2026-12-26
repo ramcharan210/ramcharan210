@@ -32,7 +32,7 @@ I'm a third-year Computer Science student at **NIT Durgapur**. I build full-stac
 <p align="center">
 <img src="./tech-ayusakshi.svg" alt="Python, RAG, PostgreSQL, pgvector, Redis, Neo4j" />
 </p>
-<p align="center"><a href="https://github.com/Team-Zenith-SIH-2026/AyuSakshi-IP-SAKTHI-Sahayak"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
+<p align="center"><a href="https://github.com/Team-Aphelion-SIH-2026/AyuSakshi-IP-SAKTHI-Sahayak-"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
 </td>
 </tr>
 <tr>
